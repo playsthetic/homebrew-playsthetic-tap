@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "gifted" do
-  version "0.8.0"
-  sha256 "97a3a81709e0be78765cafbe4b89e3e1a19c54471fa5299608080da42d8aa901"
+  version "0.9.0"
+  sha256 "0efed10a7847f5cbf484ff850e59192a57d4010e9f7b95f0cc3cd0dd53b00cfb"
 
   url "https://api.playsthetic.com/v1/gifted/download/#{version}/aarch64-apple-darwin"
   name "Gifted"

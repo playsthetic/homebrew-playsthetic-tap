@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "reporama" do
-  version "0.13.0"
-  sha256 "8eaf71fc70ae35e92c111827e467dfd43542ac9c6b06e2642f56af4b5328563c"
+  version "0.14.0"
+  sha256 "2c23335df18a2da5971dbdca7520c287990e43c35a6d1835fdb3323553ffb101"
 
   url "https://api.playsthetic.com/v1/reporama/download/#{version}/aarch64-apple-darwin"
   name "Reporama"

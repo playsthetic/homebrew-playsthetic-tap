@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "trotter" do
-  version "0.9.0"
-  sha256 "ddd94e23ee7481a754a07b9e8efffefc895d139cd179994ebed2340820eea044"
+  version "0.10.0"
+  sha256 "4766c13be13347713af1854e66254addd7066b8d7facfa302c2b0987a7ac734f"
 
   url "https://api.playsthetic.com/v1/trotter/download/#{version}/aarch64-apple-darwin"
   name "Trotter"

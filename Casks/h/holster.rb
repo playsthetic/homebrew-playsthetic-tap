@@ -2,12 +2,12 @@
 
 cask "holster" do
   version "0.6.0"
-  sha256 "40c1510b9515feed0f7c6e9c8fd7ef8fa98fd88e79a6f78cb61d40ea1a46ef2f"
+  sha256 "3fd83cedc673445af2738d67f6fefb0205d945fc19fe65c02f7220d1b68e6f2e"
 
   url "https://api.playsthetic.com/v1/holster/download/#{version}/aarch64-apple-darwin"
   name "Holster"
   desc "Dock and app switcher in a ring under the pointer"
-  homepage "https://playsthetic.com/"
+  homepage "https://playsthetic.com/holster"
 
   livecheck do
     url "https://api.playsthetic.com/v1/holster"

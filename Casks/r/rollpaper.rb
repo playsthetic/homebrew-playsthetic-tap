@@ -2,7 +2,7 @@
 
 cask "rollpaper" do
   version "1.10.0"
-  sha256 "021b1ef8e3e2fb8ebffea90145267b53fc5ccc80bcb9b87309e0eaca2af08d91"
+  sha256 "ac57c786487fe04023340b72930d16804a00e4f4123797fd607a3de64525053d"
 
   url "https://api.playsthetic.com/v1/rollpaper/download/#{version}/aarch64-apple-darwin"
   name "Rollpaper"

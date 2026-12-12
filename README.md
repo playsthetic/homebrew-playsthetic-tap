@@ -1,4 +1,4 @@
-# homebrew-playsthetic-tap
+# Playsthetic Tap
 
 Playsthetic's [applications](https://playsthetic.com/applications) for macOS.
 

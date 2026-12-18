@@ -16,6 +16,7 @@ cask "gifted" do
     end
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Gifted.app"

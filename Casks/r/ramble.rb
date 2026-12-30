@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "ramble" do
-  version "1.6.0"
-  sha256 "1aced92fc534fc9dd1a9dd10ad54983e739d4fd47d74574f9e0e0320098450fa"
+  version "1.7.0"
+  sha256 "b4d73fe64979937869b4c980c111a22e4516212735174eb4709f595c6fc8a76b"
 
   url "https://api.playsthetic.com/v1/ramble/download/#{version}/aarch64-apple-darwin"
   name "Ramble"

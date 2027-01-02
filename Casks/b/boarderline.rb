@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "boarderline" do
-  version "0.1.0"
-  sha256 "4782b766b512857d22305c56480c91bc0c50a88b1fbf47ecc62810f099e0fc66"
+  version "0.2.0"
+  sha256 "c70fc13d947c2242f2fe4a61afa52b085f59197c63c17cb8b7e069ad2cf20985"
 
   url "https://api.playsthetic.com/v1/boarderline/download/#{version}/aarch64-apple-darwin"
   name "Boarderline"

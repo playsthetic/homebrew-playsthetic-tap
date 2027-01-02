@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "dawg" do
-  version "0.1.0"
-  sha256 "a2a2ccc9a80f748a532cfdfc43d2de90535b2257dc0d05c51daf3ff448dfce2c"
+  version "0.2.0"
+  sha256 "a4236822d5643972e1bde5dd89261a5835e59b44f97d8c347268cd68bf3cf31e"
 
   url "https://api.playsthetic.com/v1/dawg/download/#{version}/aarch64-apple-darwin"
   name "Dawg"

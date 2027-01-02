@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "rigorous" do
-  version "0.13.0"
-  sha256 "9f23e336d482adb4f4e90dcf6c6c325927a39a0ff0374e5f0cb7cc8730d90c90"
+  version "0.14.0"
+  sha256 "edb506d515d0e95835f2af9e58ddd687b1021269b6f07373a2be2566c9bef88d"
 
   url "https://api.playsthetic.com/v1/rigorous/download/#{version}/aarch64-apple-darwin"
   name "Rigorous"

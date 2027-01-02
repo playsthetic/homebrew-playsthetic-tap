@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "holster" do
-  version "0.12.0"
-  sha256 "039159cc0c8fa1343be87410e90fa1cbefb967044694df539a359d175eb41fc2"
+  version "0.13.0"
+  sha256 "f595a80a4bcf6f8db45d59b14cc3753c4b1df80b2261691f07a13efc6e53e673"
 
   url "https://api.playsthetic.com/v1/holster/download/#{version}/aarch64-apple-darwin"
   name "Holster"

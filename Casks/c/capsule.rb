@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "capsule" do
-  version "0.11.0"
-  sha256 "81e09904ac91c49c788a1dd2a4ea250adbdae9e504e24795c7ef2b659034265a"
+  version "0.12.0"
+  sha256 "d5edd122e9c80fd2d6c01406735a6ba87c383d9bef5ecdd6635faff06d41a0b6"
 
   url "https://api.playsthetic.com/v1/capsule/download/#{version}/aarch64-apple-darwin"
   name "Capsule"

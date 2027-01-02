@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "peel" do
-  version "1.10.0"
-  sha256 "62d06dd4b79de2f7ed8fcf91a3cd6cf1e8512505916903dd06d842bfccf3dff7"
+  version "1.11.0"
+  sha256 "a6207d40a099204b7197d0151e740adbbfb8e2fbb1386d73e3078170b7f61e75"
 
   url "https://api.playsthetic.com/v1/peel/download/#{version}/aarch64-apple-darwin"
   name "Peel"

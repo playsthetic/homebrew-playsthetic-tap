@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "playa" do
-  version "1.10.0"
-  sha256 "f07a3fa99568c3b7acbc618bb944e1cc234089214adc8ed444aabd12804be69c"
+  version "1.11.0"
+  sha256 "544164abf632232af2cf91b42dae3a66e8086149010918e9da77e52fc137a047"
 
   url "https://api.playsthetic.com/v1/playa/download/#{version}/aarch64-apple-darwin"
   name "Playa"

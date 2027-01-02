@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "gamecase" do
-  version "1.6.0"
-  sha256 "aea6399360ac38aa937bf14c9ac6aa7786b93002340809de6c8dd7d50d4d55f4"
+  version "1.7.0"
+  sha256 "e4bb4a1ce500985901339f013869b2df9a7504a0777c2be3d27f23613e08b7dd"
 
   url "https://api.playsthetic.com/v1/gamecase/download/#{version}/aarch64-apple-darwin"
   name "Gamecase"
